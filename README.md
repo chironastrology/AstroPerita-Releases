@@ -16,7 +16,7 @@ The latest stable version of AstroPerita is available from the Releases section 
 
 Supported systems:
 
-* macOS 12 Monterey through macOS 26 Tahoe
+* macOS 13 Ventura through macOS 26 Tahoe
 * Apple Silicon
 * Intel x86_64
 
